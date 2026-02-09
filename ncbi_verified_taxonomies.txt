@@ -1,0 +1,43 @@
+NCBI Verified Taxonomies
+==================================================
+
+Eubacterium:
+  Rank: genus
+  Kingdom: Bacillati
+  Phylum: Bacillota
+  Class: Clostridia
+  Order: Eubacteriales
+  Family: Eubacteriaceae
+
+Escherichia:
+  Rank: genus
+  Kingdom: Pseudomonadati
+  Phylum: Pseudomonadota
+  Class: Gammaproteobacteria
+  Order: Enterobacterales
+  Family: Enterobacteriaceae
+
+Bifidobacterium:
+  Rank: genus
+  Kingdom: Bacillati
+  Phylum: Actinomycetota
+  Class: Actinomycetes
+  Order: Bifidobacteriales
+  Family: Bifidobacteriaceae
+
+Alistipes:
+  Rank: genus
+  Kingdom: Pseudomonadati
+  Phylum: Bacteroidota
+  Class: Bacteroidia
+  Order: Bacteroidales
+  Family: Rikenellaceae
+
+Collinsella:
+  Rank: genus
+  Kingdom: Bacillati
+  Phylum: Actinomycetota
+  Class: Coriobacteriia
+  Order: Coriobacteriales
+  Family: Coriobacteriaceae
+

@@ -1,0 +1,71 @@
+DISTANCE METRICS COMPARISON - CLUSTER STATISTICS
+======================================================================
+
+
+Jaccard Distance:
+----------------------------------------------------------------------
+  Cluster 2:  40 samples,   0 PD (  0.0%)
+  Cluster 5:  63 samples,   0 PD (  0.0%)
+  Cluster 4: 150 samples,  52 PD ( 34.7%)
+  Cluster 6: 107 samples,  60 PD ( 56.1%)
+  Cluster 8: 333 samples, 204 PD ( 61.3%)
+  Cluster 7: 174 samples, 113 PD ( 64.9%)
+  Cluster 3: 303 samples, 207 PD ( 68.3%)
+  Cluster 1: 120 samples,  94 PD ( 78.3%)
+
+  Summary:
+    PD% Range: 0.0% - 78.3%
+    PD% Spread: 78.3%
+    Protective clusters (<10% PD): 2
+    High-risk clusters (>80% PD): 0
+
+Bray-Curtis Distance:
+----------------------------------------------------------------------
+  Cluster 4: 166 samples,  74 PD ( 44.6%)
+  Cluster 1: 145 samples,  74 PD ( 51.0%)
+  Cluster 8: 216 samples, 115 PD ( 53.2%)
+  Cluster 3: 303 samples, 167 PD ( 55.1%)
+  Cluster 5: 277 samples, 162 PD ( 58.5%)
+  Cluster 6:  77 samples,  47 PD ( 61.0%)
+  Cluster 2:  35 samples,  29 PD ( 82.9%)
+  Cluster 7:  71 samples,  62 PD ( 87.3%)
+
+  Summary:
+    PD% Range: 44.6% - 87.3%
+    PD% Spread: 42.7%
+    Protective clusters (<10% PD): 0
+    High-risk clusters (>80% PD): 2
+
+Aitchison Distance:
+----------------------------------------------------------------------
+  Cluster 4:  63 samples,   0 PD (  0.0%)
+  Cluster 8: 156 samples,  59 PD ( 37.8%)
+  Cluster 7: 115 samples,  61 PD ( 53.0%)
+  Cluster 2: 273 samples, 157 PD ( 57.5%)
+  Cluster 3: 146 samples,  90 PD ( 61.6%)
+  Cluster 1: 184 samples, 118 PD ( 64.1%)
+  Cluster 5: 234 samples, 151 PD ( 64.5%)
+  Cluster 6: 119 samples,  94 PD ( 79.0%)
+
+  Summary:
+    PD% Range: 0.0% - 79.0%
+    PD% Spread: 79.0%
+    Protective clusters (<10% PD): 1
+    High-risk clusters (>80% PD): 0
+
+Prob_Jaccard Distance:
+----------------------------------------------------------------------
+  Cluster 1: 175 samples,  80 PD ( 45.7%)
+  Cluster 2: 131 samples,  62 PD ( 47.3%)
+  Cluster 4: 217 samples, 109 PD ( 50.2%)
+  Cluster 8: 242 samples, 129 PD ( 53.3%)
+  Cluster 5: 171 samples,  93 PD ( 54.4%)
+  Cluster 6:  88 samples,  52 PD ( 59.1%)
+  Cluster 3: 186 samples, 136 PD ( 73.1%)
+  Cluster 7:  80 samples,  69 PD ( 86.2%)
+
+  Summary:
+    PD% Range: 45.7% - 86.2%
+    PD% Spread: 40.5%
+    Protective clusters (<10% PD): 0
+    High-risk clusters (>80% PD): 1

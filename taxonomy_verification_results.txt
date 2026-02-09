@@ -1,0 +1,52 @@
+NCBI Taxonomy Verification Results
+==================================================
+
+Biomarker: Eubacterium
+  Status: Found
+  NCBI TaxID: 1730
+  Source: NCBI
+
+Biomarker: Clostridiales
+  Status: Not found or error
+
+Biomarker: Firmicutes
+  Status: Not found or error
+
+Biomarker: Escherichia
+  Status: Found
+  NCBI TaxID: 561
+  Source: NCBI
+
+Biomarker: Bifidobacterium
+  Status: Found
+  NCBI TaxID: 1678
+  Source: NCBI
+
+Biomarker: Alistipes
+  Status: Found
+  NCBI TaxID: 239759
+  Source: NCBI
+
+Biomarker: Collinsella
+  Status: Found
+  NCBI TaxID: 102106
+  Source: NCBI
+
+Biomarker: UBA4285
+  Status: Not found or error
+
+Biomarker: Blautia_A
+  Status: Not found or error
+
+Biomarker: CAG-83
+  Status: Not found or error
+
+Biomarker: CAG-41
+  Status: Not found or error
+
+Biomarker: Fusobacterium_A
+  Status: Not found or error
+
+Biomarker: Haemophilus_D
+  Status: Not found or error
+

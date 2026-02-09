@@ -1,0 +1,63 @@
+COUNT: 1) Healthy + Strong/Mod-Strong	1) Healthy + Strong/Mod-Strong	FAMILY: 1) Healthy + Strong/Mod-Strong	COUNT: 2) Healthy + Mod	2) Healthy + Mod	FAMILY: 2) Healthy + Mod	COUNT: 3) Healthy + Weak/Mod-Weak	3) Healthy + Weak/Mod-Weak	FAMILY: 3) Healthy + Weak/Mod-Weak	COUNT: 5) PD + Mod	5) PD + Mod	FAMILY: 5) PD + Mod	COUNT: 6) PD + Weak/Mod-Weak	6) PD + Weak/Mod-Weak	FAMILY: 6) PD + Weak/Mod-Weak	COUNT: 7) Mixed + Strong/Mod-Strong	7) Mixed + Strong/Mod-Strong	FAMILY: 7) Mixed + Strong/Mod-Strong	COUNT: 8) Mixed + Mod	8) Mixed + Mod	FAMILY: 8) Mixed + Mod	COUNT: 9) Mixed + Weak/Mod-Weak	9) Mixed + Weak/Mod-Weak	FAMILY: 9) Mixed + Weak/Mod-Weak
+5.0	g__Actinomyces	Unknown	57.0	g__Escherichia	Enterobacteriaceae	118	g__Firmicutes	Unknown	13.0	g__Clostridium	Clostridiaceae	97.0	g__Clostridium	Clostridiaceae	1.0	g__Actinomyces	Unknown	13.0	g__Escherichia	Enterobacteriaceae	24.0	g__Eisenbergiella	Unknown
+5.0	g__Barnesiella	Barnesiellaceae	49.0	g__Oscillibacter	Oscillospiraceae	115	g__Streptococcus	Streptococcaceae	10.0	g__Bacteroides	Bacteroidaceae	93.0	g__Alistipes	Rikenellaceae	1.0	g__Barnesiella	Barnesiellaceae	12.0	g__Clostridium	Clostridiaceae	21.0	g__Clostridiales	Clostridiaceae
+5.0	g__Clostridium	Clostridiaceae	42.0	g__Streptococcus	Streptococcaceae	114	g__Blautia	Lachnospiraceae	7.0	g__Barnesiella	Barnesiellaceae	92.0	g__Bacteroides	Bacteroidaceae	1.0	g__Clostridium	Clostridiaceae	12.0	g__Odoribacter	Odoribacteraceae	19.0	g__Blautia	Lachnospiraceae
+5.0	g__Escherichia	Enterobacteriaceae	39.0	g__Clostridium	Clostridiaceae	105	g__Clostridiales	Clostridiaceae	7.0	g__Haemophilus	Unknown	75.0	g__Collinsella	Coriobacteriaceae	1.0	g__Collinsella	Coriobacteriaceae	11.0	g__Bacteroides	Bacteroidaceae	18.0	g__Prevotella	Prevotellaceae
+5.0	g__Eubacterium	Eubacteriaceae	39.0	g__Eisenbergiella	Unknown	100	g__Roseburia	Lachnospiraceae	7.0	g__Streptococcus	Streptococcaceae	73.0	g__Escherichia	Enterobacteriaceae	1.0	g__Escherichia	Enterobacteriaceae	11.0	g__Eisenbergiella	Unknown	17.0	g__Bacteroides	Bacteroidaceae
+5.0	g__Firmicutes	Unknown	30.0	g__Odoribacter	Odoribacteraceae	87	g__Ruminococcus	Oscillospiraceae	5.0	g__Odoribacter	Odoribacteraceae	70.0	g__Eisenbergiella	Unknown	1.0	g__Eubacterium	Eubacteriaceae	11.0	g__Streptococcus	Streptococcaceae	17.0	g__Streptococcus	Streptococcaceae
+5.0	g__Oscillibacter	Oscillospiraceae	29.0	g__Roseburia	Lachnospiraceae	86	g__Anaerostipes	Lachnospiraceae	5.0	g__Parabacteroides	Tannerellaceae	57.0	g__Blautia	Lachnospiraceae	1.0	g__Firmicutes	Unknown	10.0	g__Barnesiella	Barnesiellaceae	16.0	g__Clostridium	Clostridiaceae
+5.0	g__Veillonella	Veillonellaceae	28.0	g__Eubacterium	Eubacteriaceae	78	g__Eisenbergiella	Unknown	5.0	g__Ruminococcus	Oscillospiraceae	57.0	g__Coprococcus	Lachnospiraceae	1.0	g__Odoribacter	Odoribacteraceae	9.0	g__Oscillibacter	Oscillospiraceae	16.0	g__Firmicutes	Unknown
+3.0	g__Prevotella	Prevotellaceae	28.0	g__Firmicutes	Unknown	78	g__Prevotella	Prevotellaceae	5.0	g__Veillonella	Veillonellaceae	57.0	g__Odoribacter	Odoribacteraceae	1.0	g__Oscillibacter	Oscillospiraceae	9.0	g__Roseburia	Lachnospiraceae	14.0	g__Parabacteroides	Tannerellaceae
+2.0	g__Clostridiales	Clostridiaceae	27.0	g__Barnesiella	Barnesiellaceae	75	g__Oscillibacter	Oscillospiraceae	4.0	g__Actinomyces	Unknown	56.0	g__Akkermansia	Akkermansiaceae	1.0	g__Veillonella	Veillonellaceae	8.0	g__bacterium	Unknown	13.0	g__Roseburia	Lachnospiraceae
+2.0	g__Odoribacter	Odoribacteraceae	26.0	g__Fusicatenibacter	Lachnospiraceae	73	g__Parabacteroides	Tannerellaceae	4.0	g__Eisenbergiella	Unknown	55.0	g__Dorea	Lachnospiraceae				7.0	g__Eubacterium	Eubacteriaceae	12.0	g__Anaerostipes	Lachnospiraceae
+1.0	g__Bifidobacterium	Bifidobacteriaceae	25.0	g__Collinsella	Coriobacteriaceae	71	g__Collinsella	Coriobacteriaceae	4.0	g__Eubacterium	Eubacteriaceae	52.0	g__Ruminococcus	Oscillospiraceae				7.0	g__Firmicutes	Unknown	12.0	g__Escherichia	Enterobacteriaceae
+1.0	g__Collinsella	Coriobacteriaceae	22.0	g__Flavonifractor	Oscillospiraceae	69	g__Eubacterium	Eubacteriaceae	4.0	g__Roseburia	Lachnospiraceae	48.0	g__Anaerostipes	Lachnospiraceae				6.0	g__Collinsella	Coriobacteriaceae	11.0	g__Alistipes	Rikenellaceae
+			20.0	g__Anaerostipes	Lachnospiraceae	64	g__Coprococcus	Lachnospiraceae	4.0	g__bacterium	Unknown	47.0	g__Fusicatenibacter	Lachnospiraceae				6.0	g__Flavonifractor	Oscillospiraceae	10.0	g__Coprococcus	Lachnospiraceae
+			17.0	g__Bacteroides	Bacteroidaceae	63	g__Dorea	Lachnospiraceae	3.0	g__Firmicutes	Unknown	43.0	g__Bifidobacterium	Bifidobacteriaceae				6.0	g__Veillonella	Veillonellaceae	10.0	g__Eubacterium	Eubacteriaceae
+			17.0	g__Clostridiales	Clostridiaceae	61	g__Fusicatenibacter	Lachnospiraceae	3.0	g__Flavonifractor	Oscillospiraceae	42.0	g__Clostridiales	Clostridiaceae				5.0	g__Actinomyces	Unknown	10.0	g__Fusicatenibacter	Lachnospiraceae
+			17.0	g__Veillonella	Veillonellaceae	56	g__Bacteroides	Bacteroidaceae	2.0	g__Acinetobacter	Unknown	40.0	g__Hungatella	Unknown				5.0	g__Ruminococcus	Oscillospiraceae	10.0	g__Ruminococcus	Oscillospiraceae
+			17.0	g__bacterium	Unknown	53	g__Flavonifractor	Oscillospiraceae	2.0	g__Alistipes	Rikenellaceae	40.0	g__Veillonella	Veillonellaceae				4.0	g__Coprococcus	Lachnospiraceae	9.0	g__Bifidobacterium	Bifidobacteriaceae
+			16.0	g__Ruminococcus	Oscillospiraceae	49	g__Escherichia	Enterobacteriaceae	2.0	g__Butyrivibrio	Unknown	39.0	g__Barnesiella	Barnesiellaceae				4.0	g__Fusicatenibacter	Lachnospiraceae	8.0	g__Collinsella	Coriobacteriaceae
+			15.0	g__Prevotella	Prevotellaceae	43	g__Eggerthella	Eggerthellaceae	2.0	g__Collinsella	Coriobacteriaceae	39.0	g__Eubacterium	Eubacteriaceae				3.0	g__Anaerostipes	Lachnospiraceae	8.0	g__Oscillibacter	Oscillospiraceae
+			12.0	g__Eggerthella	Eggerthellaceae	43	g__Parasutterella	Unknown	2.0	g__Coprobacter	Unknown	34.0	g__Lactobacillus	Lactobacillaceae				3.0	g__Bifidobacterium	Bifidobacteriaceae	7.0	g__Barnesiella	Barnesiellaceae
+			11.0	g__Blautia	Lachnospiraceae	42	g__Clostridium	Clostridiaceae	2.0	g__Escherichia	Enterobacteriaceae	34.0	g__Parasutterella	Unknown				3.0	g__Blautia	Lachnospiraceae	7.0	g__Dorea	Lachnospiraceae
+			11.0	g__Coprococcus	Lachnospiraceae	32	g__Alistipes	Rikenellaceae	2.0	g__Hungatella	Unknown	32.0	g__Flavonifractor	Oscillospiraceae				3.0	g__Clostridiales	Clostridiaceae	7.0	g__Flavonifractor	Oscillospiraceae
+			10.0	g__Actinomyces	Unknown	32	g__Odoribacter	Odoribacteraceae	1.0	g__Acetobacter	Unknown	31.0	g__Coprobacter	Unknown				3.0	g__Coprobacter	Unknown	6.0	g__Coprobacter	Unknown
+			7.0	g__Bifidobacterium	Bifidobacteriaceae	31	g__Bifidobacterium	Bifidobacteriaceae	1.0	g__Anaerostipes	Lachnospiraceae	31.0	g__Eggerthella	Eggerthellaceae				3.0	g__Haemophilus	Unknown	6.0	g__Eggerthella	Eggerthellaceae
+			7.0	g__Parabacteroides	Tannerellaceae	28	g__Barnesiella	Barnesiellaceae	1.0	g__Blautia	Lachnospiraceae	31.0	g__Roseburia	Lachnospiraceae				3.0	g__Prevotella	Prevotellaceae	6.0	g__Intestinimonas	Unknown
+			7.0	g__Paraprevotella	Prevotellaceae	28	g__Dialister	Veillonellaceae	1.0	g__Clostridiales	Clostridiaceae	29.0	g__Oscillibacter	Oscillospiraceae				2.0	g__Dorea	Lachnospiraceae	6.0	g__Odoribacter	Odoribacteraceae
+			6.0	g__Dorea	Lachnospiraceae	27	g__Akkermansia	Akkermansiaceae	1.0	g__Coprococcus	Lachnospiraceae	29.0	g__Streptococcus	Streptococcaceae				2.0	g__Faecalibacterium	Unknown	5.0	g__Haemophilus	Unknown
+			6.0	g__Haemophilus	Unknown	27	g__Klebsiella	Unknown	1.0	g__Fusicatenibacter	Lachnospiraceae	28.0	g__Firmicutes	Unknown				2.0	g__Intestinimonas	Unknown	5.0	g__Veillonella	Veillonellaceae
+			5.0	g__Akkermansia	Akkermansiaceae	27	g__Paraprevotella	Prevotellaceae	1.0	g__Intestinibacter	Unknown	27.0	g__Parabacteroides	Tannerellaceae				2.0	g__Parabacteroides	Tannerellaceae	4.0	g__Anaerotruncus	Unknown
+			5.0	g__Coprobacter	Unknown	26	g__Acinetobacter	Unknown	1.0	g__Intestinimonas	Unknown	27.0	g__Prevotella	Prevotellaceae				1.0	g__Acetobacter	Unknown	4.0	g__Lactobacillus	Lactobacillaceae
+			4.0	g__Acinetobacter	Unknown	26	g__Veillonella	Veillonellaceae	1.0	g__Paraprevotella	Prevotellaceae	24.0	g__Intestinimonas	Unknown				1.0	g__Acinetobacter	Unknown	4.0	g__Parasutterella	Unknown
+			3.0	g__Faecalibacterium	Unknown	25	g__bacterium	Unknown	1.0	g__Parasutterella	Unknown	23.0	g__Actinomyces	Unknown				1.0	g__Akkermansia	Akkermansiaceae	3.0	g__Acinetobacter	Unknown
+			2.0	g__Alistipes	Rikenellaceae	24	g__Intestinibacter	Unknown	1.0	g__Prevotella	Prevotellaceae	22.0	g__Sutterella	Unknown				1.0	g__Alistipes	Rikenellaceae	3.0	g__Megamonas	Unknown
+			2.0	g__Intestinimonas	Unknown	22	g__Coprobacter	Unknown	1.0	g__Sutterella	Unknown	20.0	g__Dialister	Veillonellaceae				1.0	g__Dialister	Veillonellaceae	2.0	g__Actinomyces	Unknown
+			2.0	g__Methanobrevibacter	Unknown	16	g__Anaerotignum	Unknown				20.0	g__Haemophilus	Unknown				1.0	g__Faecalitalea	Unknown	2.0	g__Anaerotignum	Unknown
+			1.0	g__Erysipelatoclostridium	Unknown	16	g__Lactobacillus	Lactobacillaceae				20.0	g__bacterium	Unknown				1.0	g__Hungatella	Unknown	2.0	g__Dialister	Veillonellaceae
+			1.0	g__Hungatella	Unknown	15	g__Faecalitalea	Unknown				17.0	g__Acidaminococcus	Acidaminococcaceae				1.0	g__Lactobacillus	Lactobacillaceae	2.0	g__Enterococcus	Unknown
+			1.0	g__Sutterella	Unknown	14	g__Erysipelatoclostridium	Unknown				15.0	g__Faecalibacterium	Unknown				1.0	g__Parasutterella	Unknown	2.0	g__Erysipelatoclostridium	Unknown
+						13	g__Haemophilus	Unknown				15.0	g__Klebsiella	Unknown				1.0	g__Phascolarctobacterium	Unknown	2.0	g__Faecalitalea	Unknown
+						13	g__Intestinimonas	Unknown				15.0	g__Paraprevotella	Prevotellaceae				1.0	g__Sutterella	Unknown	2.0	g__Klebsiella	Unknown
+						12	g__Phascolarctobacterium	Unknown				14.0	g__Acinetobacter	Unknown							2.0	g__Paraprevotella	Prevotellaceae
+						10	g__Enterobacter	Unknown				12.0	g__Enterococcus	Unknown							1.0	g__Acetobacter	Unknown
+						9	g__Rikenellaceae	Unknown				12.0	g__Methanobrevibacter	Unknown							1.0	g__Akkermansia	Akkermansiaceae
+						8	g__Actinomyces	Unknown				7.0	g__Acetobacter	Unknown							1.0	g__Butyrivibrio	Unknown
+						7	g__Culturomica	Unknown				7.0	g__Butyrivibrio	Unknown							1.0	g__Faecalibacterium	Unknown
+						7	g__Faecalibacterium	Unknown				7.0	g__Erysipelatoclostridium	Unknown							1.0	g__Hungatella	Unknown
+						7	g__Megamonas	Unknown				6.0	g__Pediococcus	Unknown							1.0	g__Intestinibacter	Unknown
+						7	g__Tyzzerella	Unknown				5.0	g__Anaerotignum	Unknown							1.0	g__Methanobrevibacter	Unknown
+						6	g__Butyrivibrio	Unknown				5.0	g__Intestinibacter	Unknown							1.0	g__Sutterella	Unknown
+						4	g__Methanobrevibacter	Unknown				4.0	g__Enterobacter	Unknown									
+						4	g__Sutterella	Unknown				4.0	g__Faecalitalea	Unknown									
+						3	g__Acetobacter	Unknown				4.0	g__Megamonas	Unknown									
+						3	g__Anaerotruncus	Unknown				4.0	g__Phascolarctobacterium	Unknown									
+						3	g__Hungatella	Unknown				3.0	g__Tyzzerella	Unknown									
+						2	g__Bacteria	Unknown				2.0	g__Culturomica	Unknown									
+						2	g__Dielma	Unknown				2.0	g__Megasphaera	Unknown									
+						2	g__Enterococcus	Unknown				1.0	g__Anaerotruncus	Unknown									
+						1	g__Acidaminococcus	Acidaminococcaceae				1.0	g__Bacteroidales	Unknown									
+						1	g__Enorma	Unknown															
+						1	g__Megasphaera	Unknown															
+						1	g__Pseudomonas	Unknown															

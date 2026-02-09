@@ -1,0 +1,218 @@
+BACTERIAL GUILDS (CO-OCCURRENCE GROUPS)
+======================================================================
+
+
+Guild 1: 17 bacteria
+Disease Association: Log2FC = +1.346 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__Anaerococcus
+  g__Blautia
+  g__CAG-196
+  g__Campylobacter_B
+  g__Clostridium_Q
+  g__Corynebacterium
+  g__Emergencia
+  g__Enterococcus_B
+  g__Ezakiella
+  g__Fenollaria
+  g__Finegoldia
+  g__Fournierella
+  g__Intestinimonas
+  g__Lachnoclostridium_A
+  g__Lacticaseibacillus
+  g__Lactococcus
+  g__Lawsonella
+
+Guild 2: 15 bacteria
+Disease Association: Log2FC = -0.103 ↓ HC-enriched
+----------------------------------------------------------------------
+  g__Anaerofustis
+  g__Bacillus
+  g__Bacteroides
+  g__Clostridium_AP
+  g__Clostridium_AQ
+  g__Dielma
+  g__Eggerthella
+  g__Erysipelatoclostridium
+  g__Extibacter
+  g__Flavonifractor
+  g__Fusobacterium_A
+  g__Gordonibacter
+  g__Hungatella
+  g__Lacrimispora
+  g__Lactonifactor
+
+Guild 3: 9 bacteria
+Disease Association: Log2FC = -0.502 ↓ HC-enriched
+----------------------------------------------------------------------
+  g__Acinetobacter
+  g__Anaeroglobus
+  g__CAG-274
+  g__CAG-485
+  g__Chryseobacterium
+  g__Clostridium_P
+  g__Dialister
+  g__Enterococcus_A
+  g__Haemophilus_D
+
+Guild 4: 8 bacteria
+Disease Association: Log2FC = +1.800 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__Allisonella
+  g__Bulleidia
+  g__Coprobacillus
+  g__Fusobacterium
+  g__Gemella
+  g__Granulicatella
+  g__Lactobacillus
+  g__Ligilactobacillus
+
+Guild 5: 32 bacteria
+Disease Association: Log2FC = +0.042 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__51-20
+  g__Acidaminococcus
+  g__Alloprevotella
+  g__Aphodousia
+  g__BX7
+  g__Bilophila
+  g__Butyricimonas
+  g__CAG-1031
+  g__CAG-127
+  g__CAG-177
+  g__CAG-217
+  g__CAG-266
+  g__CAG-273
+  g__CAG-302
+  g__CAG-452
+  g__CAG-465
+  g__CAG-488
+  g__CAZU01
+  g__Caecibacter
+  g__Catenibacterium
+  g__Coprobacter
+  g__Cryptobacteroides
+  g__Duodenibacillus
+  g__Enterobacter
+  g__Fimenecus
+  g__Fimisoma
+  g__Gabonibacter
+  g__Gemmiger
+  g__Holdemanella
+  g__JAGTTR01
+  g__Kluyvera
+  g__Limisoma
+
+Guild 6: 9 bacteria
+Disease Association: Log2FC = +0.856 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__Akkermansia
+  g__Alistipes
+  g__Alistipes_A
+  g__CAG-1427
+  g__Cloacibacillus
+  g__Desulfovibrio
+  g__Fimivivens
+  g__HGM11327
+  g__Limiplasma
+
+Guild 7: 21 bacteria
+Disease Association: Log2FC = +0.369 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__Acutalibacter
+  g__An92
+  g__Anaeromassilibacillus
+  g__Anaerotignum
+  g__Anaerotruncus
+  g__Angelakisella
+  g__Avimicrobium
+  g__Bittarella
+  g__Caproicibacter
+  g__Caproicibacterium
+  g__Christensenella
+  g__Clostridium_A
+  g__Dysosmobacter
+  g__Enterenecus
+  g__Eubacterium
+  g__Formimonas
+  g__GCA-900066905
+  g__GCA-900199385
+  g__Harryflintia
+  g__JAGZMM01
+  g__Lawsonibacter
+
+Guild 8: 15 bacteria
+Disease Association: Log2FC = +0.375 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__Actinomyces
+  g__Adlercreutzia
+  g__Bifidobacterium
+  g__Blautia_A
+  g__Butyricicoccus_A
+  g__CAG-317
+  g__CAG-873
+  g__Clostridium
+  g__Collinsella
+  g__Copromorpha
+  g__Faecalitalea
+  g__Intestinibacter
+  g__JAGZEG01
+  g__Lachnoclostridium_B
+  g__Leuconostoc
+
+Guild 9: 13 bacteria
+Disease Association: Log2FC = +0.374 ↑ PD-enriched
+----------------------------------------------------------------------
+  g__Butyribacter
+  g__CAG-115
+  g__CAG-194
+  g__CAG-269
+  g__CAG-313
+  g__CAG-492
+  g__CAG-83
+  g__CAG-95
+  g__Coprococcus
+  g__Eubacterium_R
+  g__Faecousia
+  g__Fimimonas
+  g__Limivicinus
+
+Guild 10: 21 bacteria
+Disease Association: Log2FC = -0.441 ↓ HC-enriched
+----------------------------------------------------------------------
+  g__Acetatifactor
+  g__Agathobacter
+  g__Agathobaculum
+  g__Anaerobutyricum
+  g__Anaerostipes
+  g__Bariatricus
+  g__CAG-41
+  g__Choladocola
+  g__Coprococcus_A
+  g__Copromonas
+  g__Dorea
+  g__Dorea_A
+  g__Eisenbergiella
+  g__Enterocloster
+  g__Eubacterium_G
+  g__Eubacterium_I
+  g__Faecalibacillus
+  g__Faecalibacterium
+  g__Fusicatenibacter
+  g__Holdemania
+  g__Lachnospira
+
+======================================================================
+GUILD SUMMARY
+======================================================================
+
+Guild  4:   8 bacteria, Log2FC = +1.800 ↑ PD-enriched
+Guild  1:  17 bacteria, Log2FC = +1.346 ↑ PD-enriched
+Guild  6:   9 bacteria, Log2FC = +0.856 ↑ PD-enriched
+Guild  3:   9 bacteria, Log2FC = -0.502 ↓ HC-enriched
+Guild 10:  21 bacteria, Log2FC = -0.441 ↓ HC-enriched
+Guild  8:  15 bacteria, Log2FC = +0.375 ↑ PD-enriched
+Guild  9:  13 bacteria, Log2FC = +0.374 ↑ PD-enriched
+Guild  7:  21 bacteria, Log2FC = +0.369 ↑ PD-enriched
+Guild  2:  15 bacteria, Log2FC = -0.103 ↓ HC-enriched
+Guild  5:  32 bacteria, Log2FC = +0.042 ↑ PD-enriched

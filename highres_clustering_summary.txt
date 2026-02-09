@@ -1,0 +1,78 @@
+HIGH-RESOLUTION CLUSTERING ANALYSIS (15 clusters)
+======================================================================
+
+CLUSTER DETAILS (sorted by PD enrichment):
+----------------------------------------------------------------------
+
+Cluster 2: 40 samples
+  0 PD (0.0%), 40 HC
+  Interpretation: Protective
+
+Cluster 8: 63 samples
+  0 PD (0.0%), 63 HC
+  Interpretation: Protective
+
+Cluster 7: 150 samples
+  52 PD (34.7%), 98 HC
+  Interpretation: Health-leaning
+
+Cluster 14: 75 samples
+  32 PD (42.7%), 43 HC
+  Interpretation: Neutral
+
+Cluster 3: 60 samples
+  33 PD (55.0%), 27 HC
+  Interpretation: Mild PD
+
+Cluster 9: 107 samples
+  60 PD (56.1%), 47 HC
+  Interpretation: Mild PD
+
+Cluster 13: 101 samples
+  58 PD (57.4%), 43 HC
+  Interpretation: Mild PD
+
+Cluster 10: 76 samples
+  48 PD (63.2%), 28 HC
+  Interpretation: Mild PD
+
+Cluster 11: 98 samples
+  65 PD (66.3%), 33 HC
+  Interpretation: Mild PD
+
+Cluster 15: 115 samples
+  77 PD (67.0%), 38 HC
+  Interpretation: Mild PD
+
+Cluster 4: 92 samples
+  65 PD (70.7%), 27 HC
+  Interpretation: PD-associated
+
+Cluster 6: 108 samples
+  77 PD (71.3%), 31 HC
+  Interpretation: PD-associated
+
+Cluster 5: 43 samples
+  32 PD (74.4%), 11 HC
+  Interpretation: PD-associated
+
+Cluster 1: 120 samples
+  94 PD (78.3%), 26 HC
+  Interpretation: PD-associated
+
+Cluster 12: 42 samples
+  37 PD (88.1%), 5 HC
+  Interpretation: Strong PD
+
+======================================================================
+KEY FINDINGS:
+----------------------------------------------------------------------
+• Protective clusters (0% PD): 2
+  - Cluster 2: 40 samples
+  - Cluster 8: 63 samples
+
+• Strong PD clusters (≥80% PD): 1
+  - Cluster 12: 42 samples (88.1% PD)
+
+• High-resolution clustering reveals 15 distinct
+  microbiome patterns with PD% ranging from 0% to 88.1%

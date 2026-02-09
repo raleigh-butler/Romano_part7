@@ -1,0 +1,79 @@
+ALPHA DIVERSITY ANALYSIS: PD vs HC
+================================================================================
+
+16S SEQUENCING RESULTS
+--------------------------------------------------------------------------------
+
+Species Richness:
+  PD:  52.532 ± 18.992
+  HC:  54.289 ± 24.486
+  Difference: -1.758 (HC-elevated)
+  p-value: 4.6296e-02
+  Cohen's d: -0.080
+
+Shannon Diversity:
+  PD:  2.472 ± 0.470
+  HC:  2.379 ± 0.547
+  Difference: +0.093 (PD-elevated)
+  p-value: 5.7778e-03
+  Cohen's d: +0.182
+
+Simpson Index:
+  PD:  0.836 ± 0.103
+  HC:  0.816 ± 0.120
+  Difference: +0.020 (PD-elevated)
+  p-value: 3.0726e-03
+  Cohen's d: +0.176
+
+Pielou's Evenness:
+  PD:  0.635 ± 0.102
+  HC:  0.629 ± 0.116
+  Difference: +0.006 (PD-elevated)
+  p-value: 1.5065e-01
+  Cohen's d: +0.052
+
+
+SHOTGUN METAGENOMICS RESULTS
+--------------------------------------------------------------------------------
+
+Species Richness:
+  PD:  41.732 ± 7.016
+  HC:  39.648 ± 7.459
+  Difference: +2.083 (PD-elevated)
+  p-value: 2.0145e-07
+  Cohen's d: +0.288
+
+Shannon Diversity:
+  PD:  2.137 ± 0.454
+  HC:  2.058 ± 0.472
+  Difference: +0.079 (PD-elevated)
+  p-value: 1.3178e-03
+  Cohen's d: +0.170
+
+Simpson Index:
+  PD:  0.774 ± 0.137
+  HC:  0.753 ± 0.148
+  Difference: +0.021 (PD-elevated)
+  p-value: 3.3470e-03
+  Cohen's d: +0.145
+
+Pielou's Evenness:
+  PD:  0.575 ± 0.119
+  HC:  0.562 ± 0.126
+  Difference: +0.013 (PD-elevated)
+  p-value: 6.8694e-02
+  Cohen's d: +0.104
+
+
+KEY FINDINGS
+--------------------------------------------------------------------------------
+
+16S Sequencing:
+  • Species Richness: HC-elevated (p=0.0463, d=-0.08)
+  • Shannon Diversity: PD-elevated (p=0.0058, d=+0.18)
+  • Simpson Index: PD-elevated (p=0.0031, d=+0.18)
+
+Shotgun Metagenomics:
+  • Species Richness: PD-elevated (p=0.0000, d=+0.29)
+  • Shannon Diversity: PD-elevated (p=0.0013, d=+0.17)
+  • Simpson Index: PD-elevated (p=0.0033, d=+0.15)

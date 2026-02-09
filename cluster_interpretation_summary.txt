@@ -1,0 +1,58 @@
+MICROBIOME CLUSTERING ANALYSIS SUMMARY
+NO_WEIS Top Performers Dataset
+======================================================================
+
+Total Samples: 1290
+PD Patients: 730 (56.6%)
+Healthy Controls: 560 (43.4%)
+Studies: Aho, Jo, Keshavarzian, Nishiwaki, Petrov, Tan, Zhang
+
+CLUSTER DETAILS (sorted by PD enrichment):
+----------------------------------------------------------------------
+
+Cluster 2: 40 samples
+  Composition: 0 PD (0.0%), 40 HC
+  Interpretation: 🛡️ Strongly protective
+  → These individuals have microbiome patterns strongly
+     associated with health. Potentially protective signatures.
+
+Cluster 5: 63 samples
+  Composition: 0 PD (0.0%), 63 HC
+  Interpretation: 🛡️ Strongly protective
+  → These individuals have microbiome patterns strongly
+     associated with health. Potentially protective signatures.
+
+Cluster 4: 150 samples
+  Composition: 52 PD (34.7%), 98 HC
+  Interpretation: 🟢 Health-leaning
+
+Cluster 6: 107 samples
+  Composition: 60 PD (56.1%), 47 HC
+  Interpretation: 🔴 Mild PD association
+
+Cluster 8: 333 samples
+  Composition: 204 PD (61.3%), 129 HC
+  Interpretation: 🔴 Mild PD association
+
+Cluster 7: 174 samples
+  Composition: 113 PD (64.9%), 61 HC
+  Interpretation: 🔴 Mild PD association
+
+Cluster 3: 303 samples
+  Composition: 207 PD (68.3%), 96 HC
+  Interpretation: 🔴 PD-associated
+
+Cluster 1: 120 samples
+  Composition: 94 PD (78.3%), 26 HC
+  Interpretation: 🔴 Strongly PD-associated
+  → These individuals have microbiome patterns strongly
+     associated with Parkinson's disease.
+
+======================================================================
+KEY FINDINGS:
+----------------------------------------------------------------------
+• Clusters 2 & 5: 103 samples with 0% PD (pure healthy signatures)
+• Cluster 1: 120 samples with 78.3% PD (strongest disease association)
+• Natural separation of samples by disease status without using
+  disease labels - clustering based purely on microbiome composition
+• Suggests distinct microbiome 'states' correlate with PD vs health

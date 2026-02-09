@@ -1,0 +1,36 @@
+SMG_rank	SMG_top_combo_top_biomarkers	kingdom	phylum	class	order	family	SMG_frequency_in_top_combos (where AUC > 0.5)	SMG_percentage_occurrence_in_top_combos		16S_rank	16S_top_combo_top_biomarkers	kingdom	phylum	class	order	family	16S_frequency_in_top_combos (where AUC > 0.5)	16S_percentage_occurrence_in_top_combos
+1	Bifidobacterium	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	170	63.2		1	Fusicatenibacter	Bacillati	Actinomycetota	Actinomycetes	Bifidobacteriales	Bifidobacteriaceae	190	63.76
+2	Streptococcus	Bacillati	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	168	62.45		2	Ruthenibacterium	Bacillati	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	186	62.42
+3	Lactobacillus	Bacillati	Actinomycetota	Actinomycetes	Bifidobacteriales	Bifidobacteriaceae	138	51.3		3	Bifidobacterium	Bacillati	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	155	52.01
+4	Eubacterium	Unknown	Unknown	Unknown	Unknown	Unknown	132	49.07		4	UBA4285	Bacillati	Bacillota	Clostridia	Eubacteriales	Eubacteriaceae	148	49.66
+5	Anaerostipes	Bacillati	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	130	48.33		5	Lactobacillus	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	146	48.99
+6	Firmicutes	Bacillati	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	126	46.84		6	Faecalibacterium	Bacillati	Unknown	Unknown	Unknown	Unknown	139	46.64
+7	Alistipes	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	120	44.61		7	Copromonas	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Rikenellaceae	136	45.64
+8	Collinsella	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Rikenellaceae	119	44.24		8	Alistipes	Bacillati	Actinomycetota	Coriobacteriia	Coriobacteriales	Coriobacteriaceae	131	43.96
+9	Clostridiales	Unknown	Unknown	Unknown	Unknown	Unknown	113	42.01		9	Blautia_A	Bacillati	Bacillota	Clostridia	Eubacteriales	Unknown	130	43.62
+10	Clostridium	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	98	36.43		10	Prevotella	Bacillati	Bacillota	Clostridia	Eubacteriales	Clostridiaceae	112	37.58
+11	Ruminococcus	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	94	34.94		11	Roseburia	Bacillati	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	102	34.23
+12	Prevotella	Bacillati	Bacillota	Clostridia	Eubacteriales	Unknown	86	31.97		12	Gemmiger	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	97	32.55
+13	Oscillibacter	Pseudomonadati	Pseudomonadota	Betaproteobacteria	Burkholderiales	Sutterellaceae	85	31.6		13	Mesosutterella	Bacillati	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	92	30.87
+14	Bacteroides	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	80	29.74		14	Agathobacter	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	88	29.53
+15	Hungatella	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	80	29.74		15	Bacteroides	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	83	27.85
+16	Intestinimonas	Pseudomonadati	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	68	25.28		16	Akkermansia	Bacillati	Bacillota	Clostridia	Eubacteriales	Unknown	76	25.5
+17	Dialister	Bacillati	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	65	24.16		17	Limosilactobacillus	Bacillati	Bacillota	Negativicutes	Veillonellales	Veillonellaceae	67	22.48
+18	Eisenbergiella	Bacillati	Bacillota	Clostridia	Eubacteriales	Butyricicoccaceae	62	23.05		18	Agathobaculum	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	67	22.48
+19	Flavonifractor	Bacillati	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	60	22.3		19	Streptococcus	Bacillati	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	67	22.48
+20	Roseburia	Bacillati	Bacillota	Clostridia	Eubacteriales	Unknown	56	20.82		20	Scatomorpha	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	62	20.81
+21	Blautia	Bacillati	Bacillota	Clostridia	Eubacteriales	Unknown	51	18.96		21	Limiplasma	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	54	18.12
+22	Coprococcus	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	49	18.22		22	Parabacteroides	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	53	17.79
+23	Parabacteroides	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	48	17.84		23	Ventrimonas	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	50	16.78
+24	Akkermansia	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	43	15.99		24	Lachnospira	Pseudomonadati	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	48	16.11
+25	Barnesiella	Unknown	Unknown	Unknown	Unknown	Unknown	42	15.61		25	CAG-83	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Barnesiellaceae	46	15.44
+26	Fusicatenibacter	Unknown	Unknown	Unknown	Unknown	Unknown	41	15.24		26	Fusobacterium_A	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	43	14.43
+27	Eggerthella	Bacillati	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	39	14.5		27	Dysosmobacter	Bacillati	Actinomycetota	Coriobacteriia	Eggerthellales	Eggerthellaceae	41	13.76
+28	Dorea	Unknown	Unknown	Unknown	Unknown	Unknown	36	13.38		28	CAG-41	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	34	11.41
+29	Escherichia	Unknown	Unknown	Unknown	Unknown	Unknown	29	10.78		29	Haemophilus_D	Pseudomonadati	Pseudomonadota	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	31	10.4
+30	Odoribacter	Bacillati	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	27	10.04		30	Enterocloster	Pseudomonadati	Bacteroidota	Bacteroidia	Bacteroidales	Odoribacteraceae	30	10.07
+31										31								
+32										32								
+33										33								
+34										34								
+35										35								

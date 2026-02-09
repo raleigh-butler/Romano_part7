@@ -1,0 +1,54 @@
+PAIRWISE BACTERIAL ABUNDANCE RELATIONSHIPS
+======================================================================
+
+Informative Bacteria Identified: 6
+Top 6 analyzed for pairwise comparisons
+
+INFORMATIVE BACTERIA (sorted by effect size):
+----------------------------------------------------------------------
+ 1. g__Copromonas                            Effect=+0.231 p=5.29e-14
+    Mean PD: 0.001195, Mean HC: 0.002379
+    HC-elevated
+
+ 2. g__Faecalibacterium                      Effect=+0.215 p=3.60e-11
+    Mean PD: 0.058337, Mean HC: 0.081824
+    HC-elevated
+
+ 3. g__Choladocola                           Effect=+0.209 p=4.66e-14
+    Mean PD: 0.000279, Mean HC: 0.000600
+    HC-elevated
+
+ 4. g__Bifidobacterium                       Effect=-0.207 p=1.71e-10
+    Mean PD: 0.051394, Mean HC: 0.029446
+    PD-elevated
+
+ 5. g__Enterocloster                         Effect=+0.206 p=1.09e-10
+    Mean PD: 0.001845, Mean HC: 0.003566
+    HC-elevated
+
+ 6. g__Agathobacter                          Effect=+0.205 p=9.88e-11
+    Mean PD: 0.012127, Mean HC: 0.021816
+    HC-elevated
+
+
+======================================================================
+PAIRWISE RELATIONSHIPS (A vs B)
+======================================================================
+
+Format: Bacterium A | Bacterium B | Relationship | p-value | Ratio A/B
+
+g__Faecalibacterium                      | g__Choladocola                           | A > B  | 3.21e-198 | 163.907
+g__Copromonas                            | g__Faecalibacterium                      | A < B  | 7.15e-195 | 0.025
+g__Faecalibacterium                      | g__Enterocloster                         | A > B  | 7.80e-192 | 26.438
+g__Choladocola                           | g__Bifidobacterium                       | A < B  | 1.24e-180 | 0.010
+g__Copromonas                            | g__Bifidobacterium                       | A < B  | 1.28e-144 | 0.041
+g__Bifidobacterium                       | g__Enterocloster                         | A > B  | 1.10e-132 | 16.151
+g__Faecalibacterium                      | g__Agathobacter                          | A > B  | 3.37e-132 | 4.196
+g__Choladocola                           | g__Agathobacter                          | A < B  | 1.74e-127 | 0.026
+g__Choladocola                           | g__Enterocloster                         | A < B  | 1.51e-96 | 0.161
+g__Copromonas                            | g__Agathobacter                          | A < B  | 1.08e-80 | 0.105
+g__Copromonas                            | g__Choladocola                           | A > B  | 8.69e-69 | 4.088
+g__Enterocloster                         | g__Agathobacter                          | A < B  | 2.36e-56 | 0.159
+g__Faecalibacterium                      | g__Bifidobacterium                       | A > B  | 1.17e-31 | 1.637
+g__Bifidobacterium                       | g__Agathobacter                          | A > B  | 1.20e-30 | 2.563
+g__Copromonas                            | g__Enterocloster                         | A < B  | 2.71e-12 | 0.659

@@ -1,0 +1,44 @@
+Healthy_Biomarker	Healthy_Healthy_Count	Healthy_PD_Count	Healthy_Total_Count	Healthy_Impact_Score	Healthy_Effect_Size	Healthy_Robustness	PD_Biomarker	PD_Healthy_Count	PD_PD_Count	PD_Total_Count	PD_Impact_Score	PD_Effect_Size	PD_Robustness
+g__Streptococcus	157	36	193	-61.7	0.0536	0.507	g__Clostridium	86	110	196	17.79	-0.0121	0.533
+g__Eisenbergiella	117	74	191	76.75	0.0195	0.727	g__Bacteroides	73	102	175	-166.33	0.1998	0.597
+g__Escherichia	111	75	186	-21.2	-0.0027	0.535	g__Alistipes	34	95	129	-412.2	0.2688	0.745
+g__Blautia	125	58	183	19.31	0.0385	0.514	g__Akkermansia	32	56	88	-387.13	0.2094	0.792
+g__Firmicutes	151	31	182				g__Bifidobacterium	39	43	82	-321.79	0.1886	0.861
+g__Collinsella	97	77	174	-140.44	0.1097	0.604	g__Coprobacter	27	33	60	-133.39	0.104	0.744
+g__Clostridiales	124	43	167				g__Actinomyces	23	27	50	-17.55	0.0883	0.511
+g__Roseburia	129	35	164	327.28	-0.0879	0.908	g__Lactobacillus	16	34	50	-213.45	0.184	0.515
+g__Ruminococcus	103	57	160	-50.52	0.0331	0.525	g__Haemophilus	19	27	46	13.1	-0.0085	1.0
+g__Oscillibacter	129	29	158	-13.32	0.0007	0.669	g__Hungatella	4	42	46	-159.98	0.1165	0.514
+g__Anaerostipes	106	49	155	85.37	-0.0919	0.535	g__Intestinimonas	15	25	40	-120.98	0.0838	0.628
+g__Eubacterium	102	43	145	-121.44	0.12	0.513	g__Sutterella	5	23	28	75.43	-0.0578	0.534
+g__Fusicatenibacter	87	48	135	294.68	-0.208	0.652	g__Faecalibacterium	10	15	25	257.12	-0.1968	0.621
+g__Coprococcus	75	58	133	7.47	-0.0628	0.558	g__Methanobrevibacter	6	12	18	0.0	0.0	0.0
+g__Odoribacter	64	62	126	-97.91	0.0701	0.873	g__Acidaminococcus	1	17	18	-11.42	0.0688	0.568
+g__Prevotella	96	28	124	115.28	-0.0767	0.539	g__Butyrivibrio	6	9	15	-2.63	-0.0009	0.2661
+g__Dorea	69	55	124	43.17	-0.1074	0.59	g__Enterococcus	2	12	14	33.18	0.0258	0.119
+g__Parabacteroides	80	32	112	-378.92	0.2539	0.734	g__Acetobacter	3	8	11			
+g__Flavonifractor	75	35	110	-130.78	0.1064	0.546	g__Pediococcus	0	6	6	-49.78	0.0266	0.594
+g__Barnesiella	60	46	106	-6.4	0.0091	0.57	g__Megasphaera	1	2	3	-88.89	0.0612	0.722
+g__Veillonella	48	45	93	-24.0	0.0251	0.54	g__Bacteroidales	0	1	1			
+g__Eggerthella	55	31	86	-128.1	0.1044	0.742							
+g__Parasutterella	43	35	78	-28.59	0.0022	0.62							
+g__bacterium	42	24	66										
+g__Paraprevotella	34	16	50	-18.68	-0.0172	0.507							
+g__Dialister	28	20	48	46.37	0.0004	0.547							
+g__Acinetobacter	30	16	46	17.46	-0.003	0.589							
+g__Klebsiella	27	15	42	-3.57	0.0023	0.825							
+g__Intestinibacter	24	6	30	76.47	-0.0273	0.683							
+g__Erysipelatoclostridium	15	7	22	-171.28	0.1045	0.856							
+g__Anaerotignum	16	5	21	14.78	0.034	0.581							
+g__Faecalitalea	15	4	19	9.68	0.0186	0.521							
+g__Phascolarctobacterium	12	4	16	6.39	0.0	0.516							
+g__Enterobacter	10	4	14	-17.46	0.0083	0.568							
+g__Megamonas	7	4	11	63.26	-0.0419	0.619							
+g__Tyzzerella	7	3	10										
+g__Rikenellaceae	9	0	9										
+g__Culturomica	7	2	9										
+g__Anaerotruncus	3	1	4	-270.77	0.2111	0.588							
+g__Bacteria	2	0	2										
+g__Dielma	2	0	2	-118.14	0.1194	0.533							
+g__Enorma	1	0	1	-12.13	0.0072	0.724							
+g__Pseudomonas	1	0	1	-9.87	0.0011	0.626							

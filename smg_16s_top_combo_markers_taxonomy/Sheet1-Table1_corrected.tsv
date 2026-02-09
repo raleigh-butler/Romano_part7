@@ -1,0 +1,36 @@
+SMG_rank	SMG_top_combo_top_biomarkers	kingdom	phylum	class	order	family	SMG_frequency_in_top_combos (where AUC > 0.5)	SMG_percentage_occurrence_in_top_combos	Unnamed: 9	16S_rank	16S_top_combo_top_biomarkers	kingdom.1	phylum.1	class.1	order.1	family.1	16S_frequency_in_top_combos (where AUC > 0.5)	16S_percentage_occurrence_in_top_combos
+1	Bifidobacterium	Bacteria	Actinomycetota	Actinomycetes	Bifidobacteriales	Bifidobacteriaceae	170.0	63.2		1	Fusicatenibacter	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	190.0	63.76
+2	Streptococcus	Bacteria	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	168.0	62.45		2	Ruthenibacterium	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	186.0	62.42
+3	Lactobacillus	Bacteria	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	138.0	51.3		3	Bifidobacterium	Bacteria	Actinomycetota	Actinomycetes	Bifidobacteriales	Bifidobacteriaceae	155.0	52.01
+4	Eubacterium	Bacteria	Bacillota	Clostridia	Eubacteriales	Eubacteriaceae	132.0	49.07		4	UBA4285	Bacteria	Incertae_sedis	Incertae_sedis	Incertae_sedis	Incertae_sedis	148.0	49.66
+5	Anaerostipes	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	130.0	48.33		5	Lactobacillus	Bacteria	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	146.0	48.99
+6	Firmicutes	Bacteria	Bacillota	Incertae_sedis	Incertae_sedis	Incertae_sedis	126.0	46.84		6	Faecalibacterium	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	139.0	46.64
+7	Alistipes	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Rikenellaceae	120.0	44.61		7	Copromonas	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	136.0	45.64
+8	Collinsella	Bacteria	Actinomycetota	Coriobacteriia	Coriobacteriales	Coriobacteriaceae	119.0	44.24		8	Alistipes	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Rikenellaceae	131.0	43.96
+9	Clostridiales	Bacteria	Bacillota	Clostridia	Clostridiales	Incertae_sedis	113.0	42.01		9	Blautia_A	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	130.0	43.62
+10	Clostridium	Bacteria	Bacillota	Clostridia	Eubacteriales	Clostridiaceae	98.0	36.43		10	Prevotella	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	112.0	37.58
+11	Ruminococcus	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	94.0	34.94		11	Roseburia	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	102.0	34.23
+12	Prevotella	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	86.0	31.97		12	Gemmiger	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	97.0	32.55
+13	Oscillibacter	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	85.0	31.6		13	Mesosutterella	Bacteria	Pseudomonadota	Betaproteobacteria	Burkholderiales	Sutterellaceae	92.0	30.87
+14	Bacteroides	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	80.0	29.74		14	Agathobacter	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	88.0	29.53
+15	Hungatella	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	80.0	29.74		15	Bacteroides	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	83.0	27.85
+16	Intestinimonas	Bacteria	Bacillota	Clostridia	Eubacteriales	Erysipelotrichaceae	68.0	25.28		16	Akkermansia	Bacteria	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	76.0	25.5
+17	Dialister	Bacteria	Bacillota	Negativicutes	Veillonellales	Veillonellaceae	65.0	24.16		17	Limosilactobacillus	Bacteria	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	67.0	22.48
+18	Eisenbergiella	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	62.0	23.05		18	Agathobaculum	Bacteria	Bacillota	Clostridia	Eubacteriales	Butyricicoccaceae	67.0	22.48
+19	Flavonifractor	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	60.0	22.3		19	Streptococcus	Bacteria	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	67.0	22.48
+20	Roseburia	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	56.0	20.82		20	Scatomorpha	Bacteria	Bacillota	Clostridia	Eubacteriales	Lachnospiraceae	62.0	20.81
+21	Blautia	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	51.0	18.96		21	Limiplasma	Bacteria	Bacillota	Clostridia	Eubacteriales	Lachnospiraceae	54.0	18.12
+22	Coprococcus	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	49.0	18.22		22	Parabacteroides	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	53.0	17.79
+23	Parabacteroides	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	48.0	17.84		23	Ventrimonas	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	50.0	16.78
+24	Akkermansia	Bacteria	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	43.0	15.99		24	Lachnospira	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	48.0	16.11
+25	Barnesiella	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Barnesiellaceae	42.0	15.61		25	CAG-83	Bacteria	Incertae_sedis	Incertae_sedis	Incertae_sedis	Incertae_sedis	46.0	15.44
+26	Fusicatenibacter	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	41.0	15.24		26	Fusobacterium_A	Bacteria	Fusobacteriota	Fusobacteriia	Fusobacteriales	Fusobacteriaceae	43.0	14.43
+27	Eggerthella	Bacteria	Actinomycetota	Coriobacteriia	Eggerthellales	Eggerthellaceae	39.0	14.5		27	Dysosmobacter	Bacteria	Bacillota	Clostridia	Eubacteriales	Oscillospiraceae	41.0	13.76
+28	Dorea	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	36.0	13.38		28	CAG-41	Bacteria	Incertae_sedis	Incertae_sedis	Incertae_sedis	Incertae_sedis	34.0	11.41
+29	Escherichia	Bacteria	Pseudomonadota	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	29.0	10.78		29	Haemophilus_D	Bacteria	Pseudomonadota	Gammaproteobacteria	Pasteurellales	Pasteurellaceae	31.0	10.4
+30	Odoribacter	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Odoribacteraceae	27.0	10.04		30	Enterocloster	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	30.0	10.07
+31										31								
+32										32								
+33										33								
+34										34								
+35										35								

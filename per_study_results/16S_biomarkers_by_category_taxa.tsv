@@ -1,0 +1,110 @@
+COUNT: 1) Healthy + Strong/Mod-Strong	1) Healthy + Strong/Mod-Strong	COUNT: 2) Healthy + Mod	2) Healthy + Mod	COUNT: 3) Healthy + Weak/Mod-Weak	3) Healthy + Weak/Mod-Weak	COUNT: 4) PD + Strong/Mod-Strong	4) PD + Strong/Mod-Strong	COUNT: 5) PD + Mod	5) PD + Mod	COUNT: 6) PD + Weak/Mod-Weak	6) PD + Weak/Mod-Weak	COUNT: 7) Mixed + Strong/Mod-Strong	7) Mixed + Strong/Mod-Strong	COUNT: 8) Mixed + Mod	8) Mixed + Mod	COUNT: 9) Mixed + Weak/Mod-Weak	9) Mixed + Weak/Mod-Weak
+97	g__Fusicatenibacter	103	g__Fusicatenibacter	40	g__Anaerobutyricum	88	g__Ruthenibacterium	39	g__Ruthenibacterium	38	g__Parabacteroides	21	g__Fusicatenibacter	10	g__Ruthenibacterium	5	g__Streptococcus
+75	g__Blautia_A	66	g__Faecalibacterium	38	g__Fusicatenibacter	78	g__CAG-177	37	g__Bifidobacterium	35	g__Streptococcus	21	g__Ruthenibacterium	9	g__Fusicatenibacter	4	g__Anaerobutyricum
+73	g__Anaerostipes	63	g__Agathobacter	37	g__Faecalibacterium	54	g__CAG-83	35	g__Copromorpha	32	g__CAG-83	13	g__Succinivibrio	8	g__Bifidobacterium	4	g__Anaerostipes
+68	g__Copromonas	59	g__Lawsonibacter	34	g__Blautia_A	47	g__Fimenecus	32	g__Lachnoclostridium_B	29	g__Alistipes_A	12	g__Bifidobacterium	8	g__Blautia_A	4	g__Fusicatenibacter
+64	g__Lacrimispora	59	g__Prevotella	32	g__Bacteroides	42	g__Bifidobacterium	28	g__Alistipes	25	g__Porphyromonas_A	12	g__Blautia_A	8	g__UBA1417	4	g__Prevotella
+62	g__CAG-41	56	g__Agathobaculum	27	g__Agathobacter	37	g__Enterobacter	27	g__Blautia_A	25	g__Ruthenibacterium	12	g__CAG-177	7	g__CAG-41	3	g__Parabacteroides
+60	g__Gemmiger	50	g__CAG-41	26	g__Streptococcus	36	g__Bilophila	26	g__Anaerobutyricum	20	g__Akkermansia	10	g__Alistipes	7	g__Streptococcus	3	g__UBA4285
+59	g__UBA4285	48	g__Streptococcus	24	g__UBA4285	34	g__UBA1774	25	g__Anaerostipes	20	g__Clostridium_AP	10	g__Fimenecus	6	g__Agathobacter	2	g__Bilophila
+57	g__Megasphaera	42	g__Bariatricus	22	g__Anaerostipes	34	g__UBA3857	25	g__Streptococcus	20	g__Hungatella	8	g__Anaerostipes	6	g__Faecalibacterium	2	g__Ruthenibacterium
+56	g__Agathobacter	39	g__Intestinibacter	19	g__CAG-41	33	g__Caecibacter	20	g__Erysipelatoclostridium	19	g__Lachnospira	8	g__Bilophila	5	g__Clostridium_AP	2	g__Succinivibrio
+54	g__Prevotella	38	g__UBA4285	17	g__Faecalibacillus	33	g__UBA1417	19	g__Butyricimonas	18	g__Pseudomonas_E	8	g__CAG-83	5	g__Copromorpha	2	g__UBA7173
+48	g__Schaedlerella	37	g__Copromonas	17	g__Pseudomonas_E	31	g__Copromorpha	18	g__CAG-83	15	g__Corynebacterium	8	g__Romboutsia	5	g__Intestinibacter	1	g__Alistipes_A
+47	g__Phocaeicola	33	g__Anaerostipes	16	g__Intestinibacter	29	g__Blautia_A	18	g__Fenollaria	15	g__Fusicatenibacter	7	g__CAG-485	5	g__Pseudomonas_E	1	g__Anaerococcus
+45	g__Bariatricus	32	g__CAG-485	16	g__Lawsonibacter	28	g__Anaerobutyricum	18	g__Turicibacter	15	g__Gemmiger	7	g__Copromonas	5	g__Succinivibrio	1	g__Anaerotruncus
+44	g__Ruthenibacterium	32	g__UBA1417	15	g__Lachnospira	28	g__Intestinibacter	15	g__Limiplasma	14	g__Bifidobacterium	6	g__Agathobacter	5	g__UBA1394	1	g__Bacteroides
+44	g__Succinivibrio	31	g__Lachnospira	12	g__Eubacterium_R	27	g__Acidaminococcus	15	g__Schaedlerella	14	g__Lacticaseibacillus	6	g__Anaerobutyricum	4	g__Anaerostipes	1	g__Bariatricus
+42	g__Streptococcus	27	g__Blautia_A	12	g__Prevotella	26	g__Fusicatenibacter	14	g__Clostridium	14	g__Mitsuokella	6	g__Bacteroides	4	g__Lachnospira	1	g__Bifidobacterium
+41	g__Faecalibacillus	27	g__Pseudomonas_E	10	g__Clostridium_Q	26	g__Lactobacillus	14	g__Faecalibacillus	13	g__Phocaeicola	6	g__Bariatricus	4	g__UBA4285	1	g__Blautia_A
+40	g__Roseburia	26	g__Choladocola	10	g__RUG115	25	g__Succinivibrio	12	g__Dysosmobacter	13	g__Prevotella	6	g__Copromorpha	4	g__Victivallis	1	g__CAG-41
+39	g__Bifidobacterium	26	g__Succinivibrio	9	g__Bariatricus	23	g__Desulfovibrio	12	g__Intestinimonas	11	g__CAG-41	6	g__Dysosmobacter	3	g__Agathobaculum	1	g__Collinsella
+39	g__Romboutsia	26	g__UBA1394	9	g__CAG-485	23	g__Faecalibacterium	12	g__Romboutsia	11	g__Lactobacillus	6	g__Enterococcus_A	3	g__Alistipes_A	1	g__Eisenbergiella
+37	g__CAG-177	26	g__Victivallis	8	g__Anaeromassilibacillus	22	g__Clostridium_AQ	11	g__Peptoniphilus_A	10	g__Alistipes	6	g__Faecalibacillus	3	g__Anaerobutyricum	1	g__Faecalibacterium
+37	g__Enterococcus_A	21	g__Dysosmobacter	8	g__Copromonas	19	g__Akkermansia	11	g__Scatomorpha	10	g__Clostridium_A	6	g__Fenollaria	3	g__Bilophila	1	g__Flavonifractor
+36	g__CAG-266	21	g__Enterocloster	8	g__Porphyromonas	19	g__Ruminococcus_E	10	g__Akkermansia	10	g__Megasphaera	6	g__Paraclostridium	3	g__Prevotella	1	g__Gemmiger
+35	g__Fimenecus	21	g__Gemmiger	8	g__Roseburia	16	g__Paraclostridium	10	g__Bilophila	9	g__CAG-95	6	g__Prevotella	2	g__CAG-83	1	g__Intestinibacter
+34	g__Bilophila	21	g__Ruminococcus_D	7	g__Parabacteroides	16	g__Ruminiclostridium_E	10	g__Clostridium_A	9	g__Turicibacter	6	g__Streptococcus	2	g__Clostridium	1	g__Lawsonibacter
+34	g__Enterobacter	18	g__Bacteroides	7	g__Ruthenibacterium	15	g__Alistipes	10	g__Clostridium_AQ	8	g__Peptoniphilus_A	6	g__UBA4285	2	g__Dysosmobacter	1	g__Porphyromonas
+34	g__Ventrimonas	18	g__Butyricimonas	6	g__Dysosmobacter	15	g__Anaerostipes	10	g__Limosilactobacillus	8	g__Succinivibrio	5	g__Butyricimonas	2	g__Faecalibacillus	1	g__Porphyromonas_A
+33	g__Bacteroides	18	g__CAG-217	6	g__Eubacterium_G	14	g__Megasphaera	9	g__Anaerotignum	7	g__Anaerotignum	5	g__Lacrimispora	2	g__Lachnoclostridium_B	1	g__Pseudomonas_E
+30	g__Fusobacterium_A	18	g__UBA1774	5	g__Alloprevotella	13	g__Acetatifactor	9	g__Bacteroides	7	g__Caecibacter	5	g__Megasphaera	2	g__Lawsonibacter	1	g__Ruminococcus_D
+30	g__Sutterella	17	g__Anaerobutyricum	5	g__Coprobacter	13	g__Enterococcus_A	9	g__Lawsonibacter	7	g__Clostridium_AQ	5	g__UBA1774	2	g__Parabacteroides	1	g__Ruminococcus_E
+29	g__Ruminococcus_C	17	g__CAG-83	5	g__Erysipelatoclostridium	12	g__Collinsella	9	g__Parabacteroides	6	g__Acetatifactor	4	g__CAG-41	2	g__Porphyromonas_A	1	g__UBA1394
+28	g__Butyricimonas	17	g__Faecalibacillus	4	g__Butyricimonas	12	g__Faecousia	9	g__Pauljensenia	6	g__Collinsella	4	g__Caecibacter	2	g__RUG13077	1	g__Victivallis
+28	g__Eisenbergiella	16	g__Copromorpha	4	g__Clostridium_AP	12	g__Ligilactobacillus	9	g__RUG13077	6	g__Limosilactobacillus	4	g__Eisenbergiella	2	g__Schaedlerella	1	g__Weissella
+26	g__Lachnospira	15	g__Bilophila	4	g__Haemophilus_D	12	g__Ventricola	8	g__Corynebacterium	6	g__Ruminococcus_E	4	g__Intestinibacter	2	g__Ventrimonas		
+25	g__CAG-485	15	g__Coprobacter	4	g__UBA1394	11	g__Alistipes_A	7	g__Collinsella	5	g__Anaerotruncus	4	g__Ruminococcus_C	1	g__Anaeromassilibacillus		
+25	g__Faecalibacterium	15	g__Roseburia	4	g__Victivallis	11	g__Eubacterium_R	6	g__Anaerotruncus	5	g__Clostridium_Q	4	g__Scatomorpha	1	g__Anaerotignum		
+25	g__Intestinibacter	14	g__Bifidobacterium	3	g__Agathobaculum	11	g__Gemmiger	6	g__Enterocloster	5	g__Dysosmobacter	4	g__UBA3857	1	g__Bacteroides		
+24	g__CAG-217	12	g__Erysipelatoclostridium	3	g__Ezakiella	11	g__UBA11524	6	g__Fusicatenibacter	5	g__Scatomorpha	3	g__Akkermansia	1	g__Bariatricus		
+24	g__Dysosmobacter	12	g__Mitsuokella	3	g__Hungatella	10	g__Butyricimonas	6	g__Lacticaseibacillus	5	g__UBA7173	3	g__Collinsella	1	g__Butyricimonas		
+24	g__Veillonella	12	g__Romboutsia	3	g__Phocaeicola	10	g__CAG-485	6	g__Lactobacillus	4	g__Bilophila	3	g__Faecalibacterium	1	g__CAG-217		
+21	g__Alistipes	11	g__Clostridium_Q	2	g__Alistipes_A	9	g__Clostridium_A	6	g__Porphyromonas_A	4	g__Limiplasma	3	g__Faecousia	1	g__Choladocola		
+21	g__Copromorpha	11	g__Lacrimispora	2	g__Anaerotruncus	9	g__Faecalibacillus	6	g__Ruminococcus_D	4	g__Merdibacter	3	g__Gemmiger	1	g__Collinsella		
+21	g__Dorea_A	10	g__Eisenbergiella	2	g__Bifidobacterium	9	g__Veillonella	5	g__Agathobacter	4	g__Ruminiclostridium_E	3	g__Lachnoclostridium_B	1	g__Coprococcus_A		
+20	g__Anaerobutyricum	10	g__Lachnoclostridium_B	2	g__Lysinibacillus	8	g__Dorea	5	g__Faecalibacterium	4	g__UBA11524	3	g__Lachnospira	1	g__Copromonas		
+20	g__Enterocloster	10	g__Onthenecus	2	g__Succinivibrio	8	g__Merdisoma	5	g__PeH17	3	g__Cloacibacillus	3	g__Mesosutterella	1	g__Desulfovibrio		
+19	g__Faecousia	10	g__Ruthenibacterium	2	g__UBA7173	7	g__Scatomorpha	4	g__Agathobaculum	3	g__Copromorpha	3	g__Phocaeicola	1	g__Dorea_A		
+18	g__Acetatifactor	9	g__Eubacterium_G	2	g__Zag111	6	g__Lachnospira	4	g__Enterococcus_B	3	g__Eubacterium_G	2	g__Acidaminococcus	1	g__Eisenbergiella		
+18	g__Eubacterium_I	9	g__Fimenecus	1	g__Acetatifactor	6	g__Limiplasma	4	g__Flavonifractor	3	g__Ezakiella	2	g__CAG-217	1	g__Enterocloster		
+17	g__Agathobaculum	8	g__Anaerotignum	1	g__Akkermansia	6	g__Methanobrevibacter_A	4	g__UMGS1071	3	g__Faecalibacterium	2	g__Dorea_A	1	g__Erysipelatoclostridium		
+17	g__CAG-1427	7	g__Acetatifactor	1	g__Anaerococcus	6	g__PeH17	3	g__Adlercreutzia	3	g__Lachnoclostridium_B	2	g__Enterobacter	1	g__Fimenecus		
+16	g__Akkermansia	7	g__Anaeromassilibacillus	1	g__Anaerotignum	6	g__Spyradocola	3	g__Alistipes_A	3	g__Lawsonibacter	2	g__Enterocloster	1	g__Limosilactobacillus		
+16	g__Coprococcus_A	6	g__Eubacterium_R	1	g__Bilophila	6	g__UBA4285	3	g__Copromonas	2	g__Agathobacter	2	g__Fusobacterium_A	1	g__Massiliomicrobiota		
+16	g__Ligilactobacillus	6	g__Haemophilus_D	1	g__CAG-95	6	g__UMGS1491	3	g__Desulfovibrio	2	g__Anaerobutyricum	2	g__Intestinimonas	1	g__Mesosutterella		
+16	g__Ruminococcus_B	6	g__Oliverpabstia	1	g__Clostridium	5	g__Anaerotignum	3	g__Onthenecus	2	g__Anaerococcus	2	g__Limiplasma	1	g__Pauljensenia		
+14	g__UBA1774	6	g__Parabacteroides	1	g__Clostridium_AQ	5	g__Anaerotruncus	3	g__Phil1	2	g__Anaeromassilibacillus	2	g__Mitsuokella	1	g__Romboutsia		
+13	g__Flavonifractor	6	g__Phascolarctobacterium_A	1	g__Coprococcus_A	5	g__Clostridium	3	g__Prevotella	2	g__Bariatricus	2	g__Onthenecus	1	g__Ruminococcus_D		
+13	g__UBA1417	5	g__Clostridium_AP	1	g__Corynebacterium	5	g__Fenollaria	2	g__Acetatifactor	2	g__Butyribacter	2	g__Roseburia				
+12	g__CAG-83	5	g__Dorea_A	1	g__Flavonifractor	5	g__Phascolarctobacterium_A	2	g__CAG-217	2	g__Erysipelatoclostridium	2	g__Ruminococcus_B				
+12	g__Fenollaria	4	g__Alistipes_A	1	g__Megasphaera	4	g__Roseburia	2	g__CAG-41	2	g__Faecalibacillus	2	g__Turicibacter				
+12	g__Mediterraneibacter	4	g__CAG-127	1	g__Mitsuokella	4	g__Ruminococcus_C	2	g__Caecibacter	2	g__Flavonifractor	2	g__UBA1417				
+11	g__Lawsonibacter	4	g__Porphyromonas_A	1	g__Pararuminococcus	4	g__Schaedlerella	2	g__Choladocola	2	g__Porphyromonas	1	g__Agathobaculum				
+10	g__Oliverpabstia	4	g__RUG115	1	g__Peptoniphilus_A	4	g__Streptococcus	2	g__Clostridium_AP	2	g__Romboutsia	1	g__CAG-266				
+9	g__RUG115	4	g__Schaedlerella	1	g__Phascolarctobacterium_A	4	g__UBA737	2	g__Eisenbergiella	2	g__Roseburia	1	g__CAG-273				
+9	g__Scatomorpha	4	g__Veillonella	1	g__Ruminococcus_D	3	g__Bariatricus	2	g__Erwinia	2	g__Ruminococcus_D	1	g__Clostridium_AQ				
+9	g__UBA11524	4	g__Ventrimonas	1	g__Schaedlerella	3	g__Enterocloster	2	g__Ezakiella	2	g__UBA4285	1	g__Corynebacterium				
+8	g__Clostridium_P	3	g__Alistipes	1	g__Turicibacter	3	g__Flavonifractor	2	g__Lacrimispora	1	g__Agathobaculum	1	g__Desulfovibrio				
+8	g__Paraclostridium	3	g__CAG-492	1	g__UBA1417	3	g__Lawsonibacter	2	g__Massiliomicrobiota	1	g__Alloprevotella	1	g__Dorea				
+7	g__Choladocola	3	g__Clostridium_A	1	g__Veillonella	3	g__Mediterraneibacter	2	g__Oliverpabstia	1	g__Anaerostipes	1	g__Eubacterium_I				
+6	g__Megamonas	3	g__Coprococcus_A			3	g__Merdicola	2	g__Pseudomonas_E	1	g__Bacteroides	1	g__Flavonifractor				
+6	g__UBA3857	3	g__Fusobacterium_A			3	g__Pararuminococcus	2	g__Roseburia	1	g__Clostridium	1	g__Lawsonibacter				
+6	g__UBA7173	3	g__Lactobacillus			3	g__Prevotella	2	g__Ruminococcus_E	1	g__Copromonas	1	g__Mediterraneibacter				
+5	g__Anaerotruncus	3	g__UBA11524			3	g__RUG115	2	g__Succinivibrio	1	g__Enterobacter	1	g__Parabacteroides				
+5	g__Collinsella	3	g__Zag111			3	g__Ruminococcus_D	2	g__UBA1417	1	g__Enterocloster	1	g__PeH17				
+5	g__Desulfovibrio	2	g__Akkermansia			2	g__CAG-273	2	g__UBA1774	1	g__Haemophilus_D	1	g__Peptoniphilus_A				
+5	g__Duodenibacillus	2	g__CAG-115			2	g__CAG-313	2	g__UBA4285	1	g__Intestinibacter	1	g__Phascolarctobacterium_A				
+5	g__Lachnoclostridium_B	2	g__Clostridium			2	g__CAG-41	1	g__Bariatricus	1	g__Leuconostoc	1	g__Ruminococcus_D				
+5	g__Mitsuokella	2	g__Enterobacter			2	g__Erysipelatoclostridium	1	g__CAG-485	1	g__Massiliomicrobiota	1	g__Ruminococcus_E				
+4	g__Acidaminococcus	2	g__Flavonifractor			2	g__Eubacterium_I	1	g__CAG-95	1	g__Oliverpabstia	1	g__Schaedlerella				
+4	g__Alistipes_A	2	g__Lacticaseibacillus			2	g__Intestinimonas	1	g__Eubacterium_G	1	g__UBA1394						
+4	g__Caecibacter	2	g__Limosilactobacillus			2	g__Megamonas	1	g__Fimenecus	1	g__UBA1774						
+4	g__Clostridium_AQ	2	g__Mesosutterella			2	g__Sutterella	1	g__Gemmiger	1	g__Veillonella						
+4	g__Coprococcus	2	g__Pararuminococcus			1	g__Agathobacter	1	g__Haemophilus_D	1	g__Victivallis						
+4	g__Mesosutterella	2	g__Peptoniphilus_A			1	g__Agathobaculum	1	g__Hungatella								
+3	g__Eubacterium_R	2	g__Phocaeicola			1	g__Bacteroides	1	g__Intestinibacter								
+3	g__Lactobacillus	2	g__Porphyromonas			1	g__Bulleidia	1	g__Lachnospira								
+3	g__Merdicola	2	g__Ruminococcus_E			1	g__CAG-1427	1	g__Ligilactobacillus								
+3	g__Ruminococcus_D	1	g__Alloprevotella			1	g__CAG-266	1	g__Megasphaera								
+3	g__Ventricola	1	g__Anaerococcus			1	g__Clostridium_P	1	g__Mesosutterella								
+2	g__Clostridium_A	1	g__Anaerotruncus			1	g__Coprococcus_A	1	g__Paraclostridium								
+2	g__Erysipelatoclostridium	1	g__Caecibacter			1	g__Copromonas	1	g__Phascolarctobacterium_A								
+2	g__Limiplasma	1	g__Coprococcus			1	g__Corynebacterium	1	g__Phocaeicola								
+2	g__PeH17	1	g__Eubacterium_I			1	g__Fusobacterium_A	1	g__Porphyromonas								
+2	g__Phascolarctobacterium_A	1	g__Fenollaria			1	g__Lachnoclostridium_B	1	g__Terrisporobacter								
+2	g__Ruminococcus_E	1	g__Hungatella			1	g__Lacrimispora	1	g__Veillonella								
+1	g__Adlercreutzia	1	g__Intestinimonas			1	g__Lacticaseibacillus	1	g__Ventrimonas								
+1	g__Anaerotignum	1	g__Limiplasma			1	g__Limosilactobacillus	1	g__Weissella								
+1	g__CAG-273	1	g__RUG13077			1	g__Massiliomicrobiota										
+1	g__CAG-313	1	g__Ruminiclostridium_E			1	g__Parabacteroides										
+1	g__Intestinimonas	1	g__Scatomorpha			1	g__Pauljensenia										
+1	g__Lacticaseibacillus	1	g__Sutterella			1	g__Phocaeicola										
+1	g__Limosilactobacillus	1	g__Turicibacter			1	g__Romboutsia										
+1	g__Merdisoma	1	g__UMGS882			1	g__Ruminococcus_B										
+1	g__Onthenecus	1	g__Ventricola			1	g__Turicibacter										
+1	g__Parabacteroides	1	g__Weissella														
+1	g__Turicibacter																
+1	g__UBA1394																
+1	g__UMGS1491																
+1	g__Weissella																

@@ -1,0 +1,70 @@
+16S vs SHOTGUN METAGENOMICS (SMG) COMPARISON
+================================================================================
+
+DATASET OVERVIEW
+--------------------------------------------------------------------------------
+16S: 1290 samples × 646 bacteria
+     730 PD, 560 HC
+
+SMG: 1265 samples × 89 bacteria
+     719 PD, 546 HC
+
+
+DISCRIMINATORY POWER COMPARISON
+--------------------------------------------------------------------------------
+
+Nominal (p<0.05):
+  16S:  93 bacteria (63 PD-elevated, 30 HC-elevated)
+  SMG:  35 bacteria (28 PD-elevated, 7 HC-elevated)
+
+Weak (p<0.05, |ES|>0.1):
+  16S:  50 bacteria (27 PD-elevated, 23 HC-elevated)
+  SMG:   7 bacteria (7 PD-elevated, 0 HC-elevated)
+
+Moderate (p<0.05, |ES|>0.2):
+  16S:   6 bacteria (1 PD-elevated, 5 HC-elevated)
+  SMG:   0 bacteria (0 PD-elevated, 0 HC-elevated)
+
+
+OVERLAPPING BACTERIA (Weak threshold: p<0.05, |ES|>0.1)
+--------------------------------------------------------------------------------
+
+g__Bifidobacterium
+  16S: ES=-0.207, p=1.71e-10, PD-elevated
+  SMG: ES=-0.124, p=1.54e-04, PD-elevated
+
+g__Eisenbergiella
+  16S: ES=+0.129, p=3.65e-05, HC-elevated
+  SMG: ES=-0.114, p=3.38e-04, PD-elevated
+
+g__Lactobacillus
+  16S: ES=-0.130, p=5.10e-06, PD-elevated
+  SMG: ES=-0.131, p=5.07e-05, PD-elevated
+
+
+TOP 10 BACTERIA BY EFFECT SIZE
+--------------------------------------------------------------------------------
+
+16S:
+ 1. g__Copromonas                            ES=+0.231 p=5.29e-14 HC-elevated
+ 2. g__Faecalibacterium                      ES=+0.215 p=3.60e-11 HC-elevated
+ 3. g__Choladocola                           ES=+0.209 p=4.66e-14 HC-elevated
+ 4. g__Bifidobacterium                       ES=-0.207 p=1.71e-10 PD-elevated
+ 5. g__Enterocloster                         ES=+0.206 p=1.09e-10 HC-elevated
+ 6. g__Agathobacter                          ES=+0.205 p=9.88e-11 HC-elevated
+ 7. g__Haemophilus_D                         ES=+0.190 p=2.72e-11 HC-elevated
+ 8. g__Alistipes                             ES=-0.177 p=4.87e-08 PD-elevated
+ 9. g__Fusicatenibacter                      ES=+0.177 p=3.03e-08 HC-elevated
+10. g__Fusobacterium_A                       ES=+0.172 p=7.57e-13 HC-elevated
+
+SMG:
+ 1. g__Faecalicatena                         ES=-0.158 p=6.90e-07 PD-elevated
+ 2. g__Lactobacillus                         ES=-0.131 p=5.07e-05 PD-elevated
+ 3. g__Hungatella                            ES=-0.126 p=8.45e-05 PD-elevated
+ 4. g__Bifidobacterium                       ES=-0.124 p=1.54e-04 PD-elevated
+ 5. g__Oscillibacter                         ES=-0.123 p=1.66e-04 PD-elevated
+ 6. g__Acidaminococcus                       ES=-0.122 p=1.42e-05 PD-elevated
+ 7. g__Eisenbergiella                        ES=-0.114 p=3.38e-04 PD-elevated
+ 8. g__Anaerotruncus                         ES=-0.098 p=2.02e-03 PD-elevated
+ 9. g__Collinsella                           ES=-0.087 p=7.28e-03 PD-elevated
+10. g__Haemophilus                           ES=+0.084 p=3.73e-03 HC-elevated
